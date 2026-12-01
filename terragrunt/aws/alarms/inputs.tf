@@ -8,3 +8,15 @@ variable "slack_webhook_url" {
   type        = string
   sensitive   = true
 }
+
+variable "notify_doc_api_key" {
+  description = "The Notify API test key that should be excluded from secret alarms."
+  type        = string
+  sensitive   = true
+}
+
+variable "tsuga_test_api_key" {
+  description = "Additional Notify API key to exclude from secret alarms."
+  type        = string
+  sensitive   = true
+}
