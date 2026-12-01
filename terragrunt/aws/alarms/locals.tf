@@ -13,10 +13,13 @@ locals {
     "gcntfy-github-test-revoked",
     "gcntfy-my_test_key",
     "gcntfy-test",
+    "gcntfy-alerts_test",
     "cds-snc/notification-documentation",
     "dry-runs-test",
     "00000000-0000-0000-0000-000000000000-00000000-0000-0000-0000-000000000000",
     "11111111-1111-1111-1111-111111111111-11111111-1111-1111-1111-111111111111",
+    var.notify_doc_api_key,
+    var.tsuga_test_api_key,
   ]
   secret_detected_metric_pattern = "[(w1=\"*${join("*\" || w1=\"*", local.secret_detected_metric)}*\") && w1!=\"*${join("*\" && w1!=\"*", local.secret_detected_metric_skip)}*\"]"
 }
