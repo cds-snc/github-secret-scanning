@@ -2,7 +2,7 @@ boto3==1.44.15
 cryptography==50.0.2
 fastapi==0.165.0
 mangum==0.22.0
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
 certifi>=2026.10.19
